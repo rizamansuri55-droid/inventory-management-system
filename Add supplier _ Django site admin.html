@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)http://127.0.0.1:8000/admin/app/supplier/add/ -->
+<html lang="en-us" dir="ltr" data-theme="auto"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Add supplier | Django site admin</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="./Add supplier _ Django site admin_files/base.css">
+
+  <link rel="stylesheet" href="./Add supplier _ Django site admin_files/dark_mode.css">
+  <script src="./Add supplier _ Django site admin_files/theme.js.download"></script>
+
+
+  <link rel="stylesheet" href="./Add supplier _ Django site admin_files/nav_sidebar.css">
+  <script src="./Add supplier _ Django site admin_files/nav_sidebar.js.download" defer=""></script>
+
+
+  
+  <link rel="stylesheet" href="./Add supplier _ Django site admin_files/widgets.css">
+  <link rel="stylesheet" href="./Add supplier _ Django site admin_files/forms.css">
+
+
+
+<script src="./Add supplier _ Django site admin_files/saved_resource"></script>
+<script src="./Add supplier _ Django site admin_files/jquery.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/jquery.init.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/core.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/RelatedObjectLookups.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/actions.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/urlify.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/prepopulate.js.download"></script>
+<script src="./Add supplier _ Django site admin_files/xregexp.js.download"></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Add supplier _ Django site admin_files/responsive.css">
+    
+
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+
+<body class=" app-app model-supplier change-form" data-admin-utc-offset="0" data-admin-server-timezone="UTC">
+<a href="http://127.0.0.1:8000/admin/app/supplier/add/#content-start" class="skip-to-content-link">Skip to main content</a>
+<!-- Container -->
+<div id="container">
+
+    
+    <!-- Header -->
+    
+      <header id="header">
+        <div id="branding">
+        
+<div id="site-name"><a href="http://127.0.0.1:8000/admin/">Django administration</a></div>
+
+
+        </div>
+        
+        
+        <div id="user-tools">
+            
+                Welcome,
+                <strong>Reeza</strong>.
+            
+            
+                
+                    <a href="http://127.0.0.1:8000/">View site</a> /
+                
+                
+                    
+                    
+                
+                
+                <a href="http://127.0.0.1:8000/admin/password_change/">Change password</a> /
+                
+                <form id="logout-form" method="post" action="http://127.0.0.1:8000/admin/logout/">
+                    <input type="hidden" name="csrfmiddlewaretoken" value="zXl4qfcabEr9eRnF5NwiWiYlW7oYKElIUs1EL1Bd3k8rrP7V9BzuS8pJymYpvOHe">
+                    <button type="submit" fdprocessedid="hqurqr">Log out</button>
+                </form>
+                
+<button class="theme-toggle" fdprocessedid="3megtm">
+  <span class="visually-hidden theme-label-when-auto">Toggle theme (current theme: auto)</span>
+  <span class="visually-hidden theme-label-when-light">Toggle theme (current theme: light)</span>
+  <span class="visually-hidden theme-label-when-dark">Toggle theme (current theme: dark)</span>
+  <svg aria-hidden="true" class="theme-icon-when-auto">
+    <use xlink:href="#icon-auto"></use>
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-dark">
+    <use xlink:href="#icon-moon"></use>
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-light">
+    <use xlink:href="#icon-sun"></use>
+  </svg>
+</button>
+
+            
+        </div>
+        
+        
+        
+      </header>
+    
+    <!-- END Header -->
+    
+      <nav aria-label="Breadcrumbs">
+        
+<ol class="breadcrumbs">
+<li><a href="http://127.0.0.1:8000/admin/">Home</a></li>
+<li><a href="http://127.0.0.1:8000/admin/app/">App</a></li>
+<li><a href="http://127.0.0.1:8000/admin/app/supplier/">Suppliers</a></li>
+<li aria-current="page">Add supplier</li>
+</ol>
+
+      </nav>
+    
+    
+
+    <div class="main shifted" id="main">
+      
+        
+          
+<button class="sticky toggle-nav-sidebar" id="toggle-nav-sidebar" aria-label="Toggle navigation" fdprocessedid="jv8jhr"></button>
+<nav class="sticky" id="nav-sidebar" aria-label="Sidebar" aria-expanded="true">
+  <input type="search" id="nav-filter" placeholder="Start typing to filter…" aria-label="Filter navigation items">
+  
+
+
+  
+    <div class="app-app module current-app">
+      <table>
+        <caption>
+          <a href="http://127.0.0.1:8000/admin/app/" class="section">App</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">Model name</th>
+            <th scope="col">Add link</th>
+            <th scope="col">Change or view list link</th>
+          </tr>
+        </thead>
+        
+          
+            <tbody><tr class="model-order">
+              <th scope="row" id="app-order">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/order/">Orders</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/order/add/" class="addlink" aria-describedby="app-order">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-product">
+              <th scope="row" id="app-product">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/product/">Products</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/product/add/" class="addlink" aria-describedby="app-product">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-sale">
+              <th scope="row" id="app-sale">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/sale/">Sales</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/sale/add/" class="addlink" aria-describedby="app-sale">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-shipment">
+              <th scope="row" id="app-shipment">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/shipment/">Shipments</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/shipment/add/" class="addlink" aria-describedby="app-shipment">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-supplier current-model">
+              <th scope="row" id="app-supplier">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/supplier/" aria-current="page">Suppliers</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/supplier/add/" class="addlink" aria-describedby="app-supplier">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-warehouse">
+              <th scope="row" id="app-warehouse">
+                
+                  <a href="http://127.0.0.1:8000/admin/app/warehouse/">Warehouses</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/app/warehouse/add/" class="addlink" aria-describedby="app-warehouse">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+      </tbody></table>
+    </div>
+  
+    <div class="app-auth module">
+      <table>
+        <caption>
+          <a href="http://127.0.0.1:8000/admin/auth/" class="section">Authentication and Authorization</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">Model name</th>
+            <th scope="col">Add link</th>
+            <th scope="col">Change or view list link</th>
+          </tr>
+        </thead>
+        
+          
+            <tbody><tr class="model-group">
+              <th scope="row" id="auth-group">
+                
+                  <a href="http://127.0.0.1:8000/admin/auth/group/">Groups</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/auth/group/add/" class="addlink" aria-describedby="auth-group">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-user">
+              <th scope="row" id="auth-user">
+                
+                  <a href="http://127.0.0.1:8000/admin/auth/user/">Users</a>
+                
+              </th>
+
+              
+                <td><a href="http://127.0.0.1:8000/admin/auth/user/add/" class="addlink" aria-describedby="auth-user">Add</a></td>
+              
+
+              
+            </tr>
+          
+        
+      </tbody></table>
+    </div>
+  
+
+
+</nav>
+
+        
+      
+      <main id="content-start" class="content" tabindex="-1">
+        
+          
+        
+        <!-- Content -->
+        <div id="content" class="colM">
+          <div class="titles-and-tools">
+            <div class="titles">
+              
+              <h1>Add supplier</h1>
+              
+            </div>
+            
+
+
+          </div>
+          <div id="content-main">
+<form method="post" id="supplier_form" novalidate=""><input type="hidden" name="csrfmiddlewaretoken" value="zXl4qfcabEr9eRnF5NwiWiYlW7oYKElIUs1EL1Bd3k8rrP7V9BzuS8pJymYpvOHe">
+<div>
+
+
+
+
+
+
+
+
+
+  <fieldset class="module aligned ">
+    
+    
+    
+        <div class="form-row field-supplier_id">
+            
+                
+                <div class="flex-container">
+                    
+                        <label class="required" for="id_supplier_id">Supplier id:</label>
+                    
+                    
+                    
+                    
+                        
+                        
+                            <input type="text" name="supplier_id" class="vTextField" maxlength="10" required="" id="id_supplier_id" fdprocessedid="4a6ul">
+                        
+                    
+                </div>
+                
+            
+        </div>
+    
+        <div class="form-row field-supplier_name">
+            
+                
+                <div class="flex-container">
+                    
+                        <label class="required" for="id_supplier_name">Supplier name:</label>
+                    
+                    
+                    
+                    
+                        
+                        
+                            <input type="text" name="supplier_name" class="vTextField" maxlength="100" required="" id="id_supplier_name" fdprocessedid="u7ydm9">
+                        
+                    
+                </div>
+                
+            
+        </div>
+    
+        <div class="form-row field-state">
+            
+                
+                <div class="flex-container">
+                    
+                        <label class="required" for="id_state">State:</label>
+                    
+                    
+                    
+                    
+                        
+                        
+                            <input type="text" name="state" class="vTextField" maxlength="50" required="" id="id_state" fdprocessedid="nj6u7b">
+                        
+                    
+                </div>
+                
+            
+        </div>
+    
+        <div class="form-row field-city">
+            
+                
+                <div class="flex-container">
+                    
+                        <label class="required" for="id_city">City:</label>
+                    
+                    
+                    
+                    
+                        
+                        
+                            <input type="text" name="city" class="vTextField" maxlength="50" required="" id="id_city" fdprocessedid="beosyd">
+                        
+                    
+                </div>
+                
+            
+        </div>
+    
+    
+</fieldset>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="submit-row">
+
+<input type="submit" value="Save" class="default" name="_save" fdprocessedid="l1617l">
+
+<input type="submit" value="Save and add another" name="_addanother" fdprocessedid="3cy7y">
+<input type="submit" value="Save and continue editing" name="_continue" fdprocessedid="gd44tb">
+
+
+
+</div>
+
+
+
+    <script id="django-admin-form-add-constants" src="./Add supplier _ Django site admin_files/change_form.js.download" data-model-name="supplier" async="">
+    </script>
+
+
+
+
+<script id="django-admin-prepopulated-fields-constants" src="./Add supplier _ Django site admin_files/prepopulate_init.js.download" data-prepopulated-fields="[]">
+</script>
+
+
+</div>
+</form></div>
+
+          
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"></path></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"></path></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"></path><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"></path></symbol>
+</svg>
+<!-- END SVGs -->
+
+
+
+<span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>

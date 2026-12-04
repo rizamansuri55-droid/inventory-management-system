@@ -28,8 +28,8 @@ class Warehouse(models.Model):
 class Supplier(models.Model):
     supplier_id = models.CharField(max_length=10, unique=True)
     supplier_name = models.CharField(max_length=100)
-    city = models.CharField(max_length=100, default='')
     state = models.CharField(max_length=50)
+    city = models.CharField(max_length=50)
 
     def __str__(self):
         return self.supplier_name
